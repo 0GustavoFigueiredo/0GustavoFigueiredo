@@ -13,6 +13,9 @@ I am a fast learner, communicative, and proactive developer, constantly seeking 
 
 ### 🛠 Tech Stack
 
+#### Cybersecurity & DevSecOps
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white) ![OWASP](https://img.shields.io/badge/OWASP-%23000000.svg?style=for-the-badge&logo=owasp&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-%23FF6633.svg?style=for-the-badge) ![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-%23005A9C.svg?style=for-the-badge) ![Semgrep](https://img.shields.io/badge/Semgrep-%23000000.svg?style=for-the-badge) ![Trivy](https://img.shields.io/badge/Trivy-%2300A9E0.svg?style=for-the-badge) ![Gitleaks](https://img.shields.io/badge/Gitleaks-%23121011.svg?style=for-the-badge) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+
 #### Frontend Development
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 
